@@ -1,4 +1,4 @@
-## 📝 Este repositório utiliza a licença MIT.
+### 📝 Este repositório utiliza a licença MIT.
 
 A licença MIT é uma licença de software permissiva que permite a utilização, cópia, modificação, distribuição e venda de software sem restrições. No entanto, a licença inclui algumas regras básicas que devem ser seguidas:
 
