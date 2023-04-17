@@ -1,5 +1,3 @@
-## 🎯 Contribuindo com o projeto
-
 > ❗ Mantenha a integridade do projeto seguindo o padrão adotado
 > <br>
 > 🐫 CODE STYLE : camelCase
@@ -64,6 +62,4 @@ OBS: Caso o Husky não permita que você complete seu commit, verifique o erro q
 
 <br>
 
-## 📝 Licença
 
-Esse projeto está sob licença ISC
