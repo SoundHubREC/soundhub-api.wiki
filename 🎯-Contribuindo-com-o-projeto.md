@@ -34,6 +34,7 @@ git commit -m '<tipoDoCommit>:<mensagemDoCommit>'
 ```
 OBS: Caso o Husky não permita que você complete seu commit, verifique o erro que o gerenciador reportou e os resolva. Repita o processo de criação do commit
 ```
+> PS: Tenha certeza que o prettier está configurado como formatador de documentos default. Caso não esteja, você deve formatar o documento manualmente ou seguir esse tutorial para adicioná-lo como default: [How to make "Prettier" the default formatter in VS Code?](https://stackoverflow.com/questions/63954584/how-to-make-prettier-the-default-formatter-in-vs-code)
 
 5. Dê push nos seus commits:
 
