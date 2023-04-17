@@ -1,1 +1,0 @@
-Imagine a wonderfull text!
