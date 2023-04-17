@@ -2,7 +2,7 @@
 > <br>
 > 🐫 CODE STYLE : camelCase
 
-Para contribuir com o projeto, você precisa seguir essas etapas:
+**Para contribuir com o projeto, você precisa seguir essas etapas:**
 
 1. Clone esse repositório
 2. Crie uma branch com o nome informado no cartão do Trello (Caso você não seja membro use um nome descritivo para a sua branch):
@@ -59,7 +59,3 @@ OBS: Caso o Husky não permita que você complete seu commit, verifique o erro q
 > <br>
 
 > ❗Sempre use a develop como base.
-
-<br>
-
-
